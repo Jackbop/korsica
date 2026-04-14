@@ -1,0 +1,19 @@
+[23:01:25] Ho appena creato l'archivio di korsica, ciao korsica!
+[23:47:35] [Korsica avviata]
+[23:47:35] Korsica: Korsica è qui. Parla.
+[23:47:41] Tu: ciao chi sei
+[23:50:11] [Korsica avviata]
+[23:50:11] Korsica: Korsica è qui. Parla.
+[23:50:13] Tu: ciaio
+[23:53:16] [Korsica avviata]
+[23:53:16] Korsica: Korsica è qui. Parla.
+[23:53:18] Tu: ciao
+[23:56:56] [Korsica avviata]
+[23:56:56] Korsica: Korsica è qui. Parla.
+[23:56:58] Tu: s
+[23:59:23] [Korsica avviata]
+[23:59:23] Korsica: Korsica è qui. Parla.
+[23:59:27] Tu: si
+[23:59:28] [ERRORE] Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-3-sonnet-20240229'}, 'request_id': 'req_011Ca4QzMAVxh58wbL2Xu5UA'}
+[23:59:40] Tu: ciao
+[23:59:40] [ERRORE] Error code: 404 - {'type': 'error', 'error': {'type': 'not_found_error', 'message': 'model: claude-3-5-sonnet-20240620'}, 'request_id': 'req_011Ca4R1KUaFKnoDocZww4wi'}
